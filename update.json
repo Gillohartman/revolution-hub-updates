@@ -1,7 +1,7 @@
 {
-    "version":  "2.48.8",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.48.8.zip",
-    "sha256":  "69fd42d22af848d6b3811453a5447c9643f27bdf874bcc0d5d62706bcde67ba3",
-    "notes":  "Revolution Mic folgt automatisch dem Windows-Standardmikrofon und ist nicht mehr selbst Standard; neue Mikro-Einstellungen (stumm, Rauschunterdrueckung, automatische Lautstaerke).",
+    "version":  "2.48.9",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.48.9.zip",
+    "sha256":  "edbacea3af897573a1f02f41408f469000d4c78af0c3ee0b48d988e1c45336fd",
+    "notes":  "Live-Transfer: ganze Ordner mit Struktur; Globus ohne Zacken; Wetter nachts Mond; Sprachnachricht im Pro-Design.",
     "date":  "2026-11-28"
 }
