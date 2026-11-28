@@ -1,7 +1,7 @@
 {
-    "version":  "2.48.9",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.48.9.zip",
-    "sha256":  "edbacea3af897573a1f02f41408f469000d4c78af0c3ee0b48d988e1c45336fd",
-    "notes":  "Live-Transfer: ganze Ordner mit Struktur; Globus ohne Zacken; Wetter nachts Mond; Sprachnachricht im Pro-Design.",
+    "version":  "2.49.0",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.49.0.zip",
+    "sha256":  "d47937bf962c6254b0341aef9de8d450b2a8d54d3e135fc2f5e62c4e13d7f0e6",
+    "notes":  "Kindersicherung: Task-Manager/Terminal sofort zu, fremde Browser/Store/Installer gesperrt, Downloads aus, SafeSearch fest und minuetlich nachgezogen, keine Meldungsflut; Freischalten per Ticket mit Code.",
     "date":  "2026-11-28"
 }
