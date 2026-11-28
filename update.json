@@ -1,7 +1,7 @@
 {
-    "version":  "2.48.4",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.48.4.zip",
-    "sha256":  "1b180a4d369c376ff5b9c1634cce6225432af34dee21a31ca7d22bbb0694efc3",
-    "notes":  "Revolution Max: CHF 5.99/Monat oder 59.90/Jahr – neu mit eigenen GIFs auf der Ajazz-Tastatur.",
+    "version":  "2.48.5",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.48.5.zip",
+    "sha256":  "c1f34008fa083c22fda5fb983dece345edd2ded6fc0fda60061474fc95018232",
+    "notes":  "Live-Transfer (Dateien direkt von PC zu PC per Code), Radio in Worldview, Anrufe/Klingelton/Sprachnachrichten repariert (virtuelles Kabel wird nicht mehr Standard-Lautsprecher), Clipper: Mikro standardmaessig an, Kamera nur mit laufendem Clipper, fluessigere Clips, weniger Kaestchen im Glas-Design.",
     "date":  "2026-11-28"
 }
