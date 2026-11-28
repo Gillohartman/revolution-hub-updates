@@ -1,7 +1,7 @@
 {
-    "version":  "2.49.1",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.49.1.zip",
-    "sha256":  "b564c9e3d131cafafb0160f64714763c6c94e91e624b33b03e03f99030209311",
-    "notes":  "Face ID und PIN-vergessen-Ticket fuer die Kindersicherung, Ticket-Chat mit Bildern, Live-Transfer schneller und gleichzeitig hoch/runter, Revolution Mic ohne Hall, Ulanzi Halten=Stopp, Clipper-Mikro verbindet neu, Facecam genauer, Keystrokes neu, Creamy Keys, Fenster skaliert, Dock nur auf der Startseite.",
+    "version":  "2.49.2",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.49.2.zip",
+    "sha256":  "569c221c25b802d05cf1f340f41925eebee9072d8ea52bab93e939846eced896",
+    "notes":  "GPU-Render-Test (Punkte, Einstufung, mehrere Render-Fenster), Anrufe im Support-Ticket, eigener Klingelton + Freizeichen + eigene Datei, Live-Transfer-Abstaende, Radio-App entfernt (ist in der Weltansicht)",
     "date":  "2026-11-28"
 }
