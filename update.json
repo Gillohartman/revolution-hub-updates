@@ -1,7 +1,7 @@
 {
-    "version":  "2.49.0",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.49.0.zip",
-    "sha256":  "d47937bf962c6254b0341aef9de8d450b2a8d54d3e135fc2f5e62c4e13d7f0e6",
-    "notes":  "Kindersicherung: Task-Manager/Terminal sofort zu, fremde Browser/Store/Installer gesperrt, Downloads aus, SafeSearch fest und minuetlich nachgezogen, keine Meldungsflut; Freischalten per Ticket mit Code.",
+    "version":  "2.49.1",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.49.1.zip",
+    "sha256":  "b564c9e3d131cafafb0160f64714763c6c94e91e624b33b03e03f99030209311",
+    "notes":  "Face ID und PIN-vergessen-Ticket fuer die Kindersicherung, Ticket-Chat mit Bildern, Live-Transfer schneller und gleichzeitig hoch/runter, Revolution Mic ohne Hall, Ulanzi Halten=Stopp, Clipper-Mikro verbindet neu, Facecam genauer, Keystrokes neu, Creamy Keys, Fenster skaliert, Dock nur auf der Startseite.",
     "date":  "2026-11-28"
 }
