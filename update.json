@@ -1,7 +1,7 @@
 {
-    "version":  "2.48.5",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.48.5.zip",
-    "sha256":  "c1f34008fa083c22fda5fb983dece345edd2ded6fc0fda60061474fc95018232",
-    "notes":  "Live-Transfer (Dateien direkt von PC zu PC per Code), Radio in Worldview, Anrufe/Klingelton/Sprachnachrichten repariert (virtuelles Kabel wird nicht mehr Standard-Lautsprecher), Clipper: Mikro standardmaessig an, Kamera nur mit laufendem Clipper, fluessigere Clips, weniger Kaestchen im Glas-Design.",
+    "version":  "2.48.6",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.48.6.zip",
+    "sha256":  "699e6794e0ab6d1999ca26c4bd26bec73bca6004f10bfe710a101171fde6e534",
+    "notes":  "Video-Schnitt als Motion-Studio im After-Effects-Stil (Ebenen, Keyframes, Effekte, Vorkomponieren, Rendern mit Ton), Update-Fehler src.old behoben, Live-Transfer-Glas besser lesbar, eigener Klingelton moeglich.",
     "date":  "2026-11-28"
 }
