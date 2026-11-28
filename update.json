@@ -1,7 +1,7 @@
 {
-    "version":  "2.48.7",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.48.7.zip",
-    "sha256":  "ac7d65b36c6f078427d19de7d5d0f3723bf591268b246cc4124359fdf1808e8d",
-    "notes":  "Video-Schnitt: passt sich kleinen Fenstern an (Spalten und Panels), Zeitspuren immer sichtbar, Auswahlrahmen sitzen genau auf den Ebenen.",
+    "version":  "2.48.8",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.48.8.zip",
+    "sha256":  "69fd42d22af848d6b3811453a5447c9643f27bdf874bcc0d5d62706bcde67ba3",
+    "notes":  "Revolution Mic folgt automatisch dem Windows-Standardmikrofon und ist nicht mehr selbst Standard; neue Mikro-Einstellungen (stumm, Rauschunterdrueckung, automatische Lautstaerke).",
     "date":  "2026-11-28"
 }
