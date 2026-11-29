@@ -1,7 +1,7 @@
 {
-    "version":  "2.49.2",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.49.2.zip",
-    "sha256":  "569c221c25b802d05cf1f340f41925eebee9072d8ea52bab93e939846eced896",
-    "notes":  "GPU-Render-Test (Punkte, Einstufung, mehrere Render-Fenster), Anrufe im Support-Ticket, eigener Klingelton + Freizeichen + eigene Datei, Live-Transfer-Abstaende, Radio-App entfernt (ist in der Weltansicht)",
-    "date":  "2026-11-28"
+    "version":  "2.49.3",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.49.3.zip",
+    "sha256":  "de29e45a7925bb0ebfbb3a6351c68d347e188b2fbe147f1a2e5dd7a58bb30942",
+    "notes":  "Revolution Mic repariert: Mikrofon und Kabel werden nach jedem Neustart ueber den Namen gefunden (vorher ungueltige Geraete-IDs -\u003e Discord bekam nichts oder dumpfes Signal), Bluetooth-Headset-Mikros werden uebersprungen, Mix startet bei Geraeteausfall selbst neu",
+    "date":  "2026-11-29"
 }
