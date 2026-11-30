@@ -1,7 +1,7 @@
 {
-    "version":  "2.51.0",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.51.0.zip",
-    "sha256":  "c542fa9961d139b6dd53d36255024274b4a1b32bb3ba32180039622b6e20c38f",
-    "notes":  "Klavier Echtzeit-Spielmodus mit Punkten, neue Coach-Stimme, Schach-Coach still wenn aus, Island zeigt Geraete mit Akku-Ring, altes Island-Fenster entfernt, Notch/Island-Form im Shop, Revolution Mic ohne Rauschen, Diktieren live, Profil mit Tags, Bestenlisten Wordle/Tiefgang, Konto-Sync, neue Hintergrund-Auswahl, Schnee verbessert, Live-Transfer zuverlaessiger",
-    "date":  "2026-11-29"
+    "version":  "2.52.0",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.52.0.zip",
+    "sha256":  "56d0c28c830023c48b2605769a57f1513e2a1d50f371071d7e35a02f931a2765",
+    "notes":  "Neues Spiel Stocks (echte Kurse, Spielgeld, Aktien/ETFs/Krypto, Startkapital waehlbar, Bestenliste), neue Taskleiste, Themes mit mehr Tiefe und Interaktion, 3D-Modell aufgeraeumt, Bestenliste direkt in Wordle/Tiefgang/Stocks",
+    "date":  "2026-11-30"
 }
