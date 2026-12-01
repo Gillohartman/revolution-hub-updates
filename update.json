@@ -1,7 +1,8 @@
 {
-    "version":  "2.53.0",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.53.0.zip",
-    "sha256":  "0d7883954ea29e9524d398adf0aca05373b8d6558a10f4554b59d1c34ad96054",
-    "notes":  "Neues Standard-Design Default, Startseite mit 5 Bereichen ohne Scrollen, Lern-App (9 Faecher, Simulationen, Quiz), Zehn-Finger-Tippen mit Battles, Stocks Trainer-Bot und Hebel, Taskleiste mit Welle und ohne Eckstrich, Schnee klebt am Fenster, Laubhaufen, Eiszapfen, Live-Hintergruende ohne Flackern",
+    "version":  "2.54.0",
+    "displayVersion":  "1.0.0 Beta",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.54.0.zip",
+    "sha256":  "6c81d4ceb5f2916870cf71d7b005acf0c14bf32d604a12c32b458dac387e7a2b",
+    "notes":  "Startseite bearbeitbar mit Favoriten-Widget, Kategorieseiten aufgeraeumt, kleines Was-ist-neu, Klavier mit 37 Liedern, Notenimport und Notentrainer, Coach standardmaessig stumm, Stocks live, Themes mit Eiszapfen und Schneebrocken, Einstellungen aufgeraeumt (1.0.0 Beta), Chats neu mit Profilen und Weiterleiten",
     "date":  "2026-12-01"
 }
