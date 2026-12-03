@@ -1,8 +1,8 @@
 {
-    "version":  "2.55.0",
+    "version":  "2.56.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.55.0.zip",
-    "sha256":  "855807de8cbcc7e627d7198b1a14f238a5547eb373113b561ad5b2fbc9400361",
-    "notes":  "Echtes Liquid Glass (Taskleiste, Island, Schnellwechsler, Widgets), aktive Ecken, runde Island, Island-Menue in der Desktop-App, Revolution Mic leiser beim Sprechen und Auto-Verbinden, Stocks mit 160 Werten und Heatmap, neue Lernen-Startseite, Startseite ohne Flackern, Schnellwechsler repariert, Admin-Hinweise fuer Server-Regeln",
-    "date":  "2026-12-02"
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.56.0.zip",
+    "sha256":  "dbfa01943fa757e7f09ed30aaa386b26438433029b7c9749f56929ff8613a5f5",
+    "notes":  "Apple-Widgets in Liquid Glass (Uhr, Kalender, Wetter, Bildschirmzeit, System, Musik), Raster zum Einrasten, übersichtlichere Startseite, Liquid Glass als Standard, flüssiger Schnellwechsler (erst Enter setzt), Island ohne eigene Seite, kleinerer Kreis, kein dunkler Streifen mehr.",
+    "date":  "2026-12-03"
 }
