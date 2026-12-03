@@ -1,8 +1,8 @@
 {
-    "version":  "2.59.0",
+    "version":  "2.59.1",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.59.0.zip",
-    "sha256":  "1279b0af72b447c0aff89b822ec22d7baf8b6204b974ad25c60261888688d2f1",
-    "notes":  "Startseite als Übersicht ohne Scrollen, Seitenleiste flüssiger mit Favoriten und Glas-Suche, Schach ohne Neuladen, Island-Glas für Leisten, Knöpfe und alle Popups.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.59.1.zip",
+    "sha256":  "d8a3a20292f313da9a28652e09738ea2cdde28ad8a3c27aa8f04192903ab8f75",
+    "notes":  "Kindersicherung: PIN vergessen? Der Zurücksetz-Code geht jetzt direkt im Sperrbildschirm.",
     "date":  "2026-12-03"
 }
