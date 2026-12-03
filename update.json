@@ -1,8 +1,8 @@
 {
-    "version":  "2.58.0",
+    "version":  "2.58.1",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.58.0.zip",
-    "sha256":  "8024dbe7ea0798948ef18312ed3ad9b613d259710346f8afa41c50307660e908",
-    "notes":  "Seitenleiste mit allen Apps (wie Mac-Systemeinstellungen), Apps rechts randlos; Startseite zeigt Apps sofort; Desktop-Widgets, Hintergründe-Leisten und Overlays im Island-Glas.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.58.1.zip",
+    "sha256":  "7e3e334ce916e99b6cd9e7ea6409b19de863f3c9a44d324fd3e0fdea19ba65d4",
+    "notes":  "Kindersicherung: Bildschirmcode wird jetzt pro PC gemeldet – mehrere PCs im selben Konto stören sich nicht mehr.",
     "date":  "2026-12-03"
 }
