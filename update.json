@@ -1,8 +1,8 @@
 {
-    "version":  "2.57.0",
+    "version":  "2.58.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.57.0.zip",
-    "sha256":  "2a7f5d5e7f05af0a13870d979fe4a335479a6b11150a3cb8f71a681f7ae91e9d",
-    "notes":  "Island-Glas feiner: dünne ausfadende Lichtkante, breitere und glatte Brechung; Widgets und Dialoge mit derselben feinen Kante; Kindersicherung: Bildschirmcode im Konto.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.58.0.zip",
+    "sha256":  "8024dbe7ea0798948ef18312ed3ad9b613d259710346f8afa41c50307660e908",
+    "notes":  "Seitenleiste mit allen Apps (wie Mac-Systemeinstellungen), Apps rechts randlos; Startseite zeigt Apps sofort; Desktop-Widgets, Hintergründe-Leisten und Overlays im Island-Glas.",
     "date":  "2026-12-03"
 }
