@@ -1,8 +1,8 @@
 {
-    "version":  "2.56.0",
+    "version":  "2.57.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.56.0.zip",
-    "sha256":  "dbfa01943fa757e7f09ed30aaa386b26438433029b7c9749f56929ff8613a5f5",
-    "notes":  "Apple-Widgets in Liquid Glass (Uhr, Kalender, Wetter, Bildschirmzeit, System, Musik), Raster zum Einrasten, übersichtlichere Startseite, Liquid Glass als Standard, flüssiger Schnellwechsler (erst Enter setzt), Island ohne eigene Seite, kleinerer Kreis, kein dunkler Streifen mehr.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.57.0.zip",
+    "sha256":  "2a7f5d5e7f05af0a13870d979fe4a335479a6b11150a3cb8f71a681f7ae91e9d",
+    "notes":  "Island-Glas feiner: dünne ausfadende Lichtkante, breitere und glatte Brechung; Widgets und Dialoge mit derselben feinen Kante; Kindersicherung: Bildschirmcode im Konto.",
     "date":  "2026-12-03"
 }
