@@ -1,8 +1,8 @@
 {
-    "version":  "2.62.0",
+    "version":  "2.63.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.62.0.zip",
-    "sha256":  "c2be15bde6f4f20bb2d3935bba31497b10f14c6412dc9bf72d94104a830e3f84",
-    "notes":  "2.62: Geräte-Menüs in der Menüleiste (WLAN, Bluetooth, Ton, Mikro), Koffein, kleineres Kontrollzentrum mit echtem Glas, Wenig-RAM-Modus, flacheres Dock, sofortiges Minimieren per Taskleiste, Startsuche mit Alle Apps, Widgets verschmelzen, Zeigergrösse bleibt, knackigere Klicks und sauberere Oberfläche.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.63.0.zip",
+    "sha256":  "2d48b5e5323ab1a114cdfb55ab6e06949e68d9fd4ee6826bae611e5c2e855e4e",
+    "notes":  "2.63: Kindersicherung: Windows-Einstellungen sperren, Browser einzeln an/aus, nur erlaubte Apps, Hub-Funktionen (z. B. Spiele) abschalten und Entsperren aus der Ferne.",
     "date":  "2026-12-06"
 }
