@@ -1,8 +1,8 @@
 {
-    "version":  "2.61.0",
+    "version":  "2.62.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.61.0.zip",
-    "sha256":  "43381f5229b26bdf6e8cc24ec4aab226dfccd25d4481fc110d16dbe607a677ea",
-    "notes":  "2.61: Menüleiste oben wie am Mac (für jeden Bildschirm einzeln, Liquid-Glass-Knöpfe), neues Kontrollzentrum in Liquid Glass, Taskleiste als Dock.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.62.0.zip",
+    "sha256":  "c2be15bde6f4f20bb2d3935bba31497b10f14c6412dc9bf72d94104a830e3f84",
+    "notes":  "2.62: Geräte-Menüs in der Menüleiste (WLAN, Bluetooth, Ton, Mikro), Koffein, kleineres Kontrollzentrum mit echtem Glas, Wenig-RAM-Modus, flacheres Dock, sofortiges Minimieren per Taskleiste, Startsuche mit Alle Apps, Widgets verschmelzen, Zeigergrösse bleibt, knackigere Klicks und sauberere Oberfläche.",
     "date":  "2026-12-06"
 }
