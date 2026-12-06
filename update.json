@@ -1,8 +1,8 @@
 {
-    "version":  "2.60.0",
+    "version":  "2.61.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.60.0.zip",
-    "sha256":  "2ebf18757b427752d60e99a42634676d9ccbf74a1a566be9279f125168dc8a6e",
-    "notes":  "Sperrbildschirm neu (Face ID/Passwort, Windows bleibt angemeldet), neues Startmenue mit bestem Treffer und Kategorien, Mods mit KI (Pro), Widgets verschmelzen und per Ecke skalieren, eigenes Desktop-Rechtsklick-Menue, Mauszeiger-Groesse/eigener Zeiger/Drehung, Stocks repariert mit Coach-Plan und Kurssturz-Hinweisen, Crosshair beim Zielfernrohr aus, Island klarer, glatte Glas-Ecken.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.61.0.zip",
+    "sha256":  "43381f5229b26bdf6e8cc24ec4aab226dfccd25d4481fc110d16dbe607a677ea",
+    "notes":  "2.61: Menüleiste oben wie am Mac (für jeden Bildschirm einzeln, Liquid-Glass-Knöpfe), neues Kontrollzentrum in Liquid Glass, Taskleiste als Dock.",
     "date":  "2026-12-06"
 }
