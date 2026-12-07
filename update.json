@@ -1,8 +1,8 @@
 {
-    "version":  "2.66.0",
+    "version":  "2.67.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.66.0.zip",
-    "sha256":  "5d11255beaeaf6dc23790cd3e3e573589e5bd2377c434aa5da7be36ef286f60a",
-    "notes":  "Clips: eigene Mikrofon-Spur mit Mixer (Spiel/Mikro einzeln, Nur Spiel). Video-Schnitt: Audio-Mixer mit Pegel, Pan, Stumm, Solo und Master (Lautheit, Limiter); Fairlight-Mixer mit Ducking im klassischen Editor.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.67.0.zip",
+    "sha256":  "4187582dfc784661c2ac4c7182b78d27a97be3d574853cf5a488878a632bf10d",
+    "notes":  "Clips: eigene Tonspur pro lauter App (Spiel, Discord, Browser …) plus Rest/System und Mikro, mit Ton-Mixer im Clip-Player und Export. Video-Schnitt übernimmt die App-Spuren in beide Editoren. Fällt auf die gemischte Spur zurück, wenn Windows den Helfer blockiert.",
     "date":  "2026-12-07"
 }
