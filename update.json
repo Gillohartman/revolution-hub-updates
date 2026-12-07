@@ -1,8 +1,8 @@
 {
-    "version":  "2.64.0",
+    "version":  "2.65.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.64.0.zip",
-    "sha256":  "089571e1b7da38291c9490310bb7bd5947d3a4b8f6836da91aa940254f3eeb00",
-    "notes":  "2.64: Seitenleiste ziehbar und einklappbar (Symbolleiste), Apps in eigenen Ansichten (z. B. Chats) liegen nicht mehr unter der Seitenleiste.",
-    "date":  "2026-12-06"
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.65.0.zip",
+    "sha256":  "dc8005fefecbb4e94c8be537e853d83a81ce7d5ef0b45b8ba3648745a1ea86a6",
+    "notes":  "2.65.0: 3D-Assistent (Sätze ohne KI) und Direktdruck per LAN (Elegoo Centauri Carbon, Bambu Lab), GPU-Test mit PC-Check, Aktien Auto-Verkauf (Simulation), Apps zusammengelegt (Rechner, Uhr, Handy spiegeln, Geräte/RGB/Lüfter), Sperre \u0026 Face ID in der Desktop-App, Kontrollzentrum entfernt, Bluetooth direkt im Menü, Transfer- und Pro-Animation, viel Feinschliff.",
+    "date":  "2026-12-07"
 }
