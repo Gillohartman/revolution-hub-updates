@@ -1,8 +1,8 @@
 {
-    "version":  "2.65.0",
+    "version":  "2.66.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.65.0.zip",
-    "sha256":  "dc8005fefecbb4e94c8be537e853d83a81ce7d5ef0b45b8ba3648745a1ea86a6",
-    "notes":  "2.65.0: 3D-Assistent (Sätze ohne KI) und Direktdruck per LAN (Elegoo Centauri Carbon, Bambu Lab), GPU-Test mit PC-Check, Aktien Auto-Verkauf (Simulation), Apps zusammengelegt (Rechner, Uhr, Handy spiegeln, Geräte/RGB/Lüfter), Sperre \u0026 Face ID in der Desktop-App, Kontrollzentrum entfernt, Bluetooth direkt im Menü, Transfer- und Pro-Animation, viel Feinschliff.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.66.0.zip",
+    "sha256":  "5d11255beaeaf6dc23790cd3e3e573589e5bd2377c434aa5da7be36ef286f60a",
+    "notes":  "Clips: eigene Mikrofon-Spur mit Mixer (Spiel/Mikro einzeln, Nur Spiel). Video-Schnitt: Audio-Mixer mit Pegel, Pan, Stumm, Solo und Master (Lautheit, Limiter); Fairlight-Mixer mit Ducking im klassischen Editor.",
     "date":  "2026-12-07"
 }
