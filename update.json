@@ -1,8 +1,8 @@
 {
-    "version":  "2.67.0",
+    "version":  "2.68.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.67.0.zip",
-    "sha256":  "4187582dfc784661c2ac4c7182b78d27a97be3d574853cf5a488878a632bf10d",
-    "notes":  "Clips: eigene Tonspur pro lauter App (Spiel, Discord, Browser …) plus Rest/System und Mikro, mit Ton-Mixer im Clip-Player und Export. Video-Schnitt übernimmt die App-Spuren in beide Editoren. Fällt auf die gemischte Spur zurück, wenn Windows den Helfer blockiert.",
-    "date":  "2026-12-07"
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.68.0.zip",
+    "sha256":  "b0aec171f6191d15ec78f2865f93162e134908480852a3321f45338cc5bf33a0",
+    "notes":  "2.68: Echtes Glas als Standard, Passwoerter (lokaler Tresor), Face ID ueber Windows Hello, Showtime Morph, neue Live-Transfer-Karte, Crosshair neu, einheitliche Widgets ohne Schein, Apps zusammengelegt (Geraete, Bildschirmzeit, Minecraft, Store, Leistungstest), Klavier-Tempo 1x/0.5x/0.25x, Beat-Lab-Piano-Roll, Zwischenablage oben, weniger Ruckeln.",
+    "date":  "2026-12-08"
 }
