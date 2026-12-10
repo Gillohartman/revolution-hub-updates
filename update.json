@@ -1,8 +1,8 @@
 {
-    "version":  "2.71.0",
+    "version":  "2.72.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.71.0.zip",
-    "sha256":  "b67acc5a3fac9902055cb723c74ae3dfb0da6326d50528004ce532b0ccb81d79",
-    "notes":  "Globale Suche (Strg+Umschalt+Alt), Akzentfarben, Seitenleiste mit Dashboards, Island: Öffnen bringt dich genau hin, Island standardmäßig OLED-Schwarz, alte Island-Widgets entfernt.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.72.0.zip",
+    "sha256":  "0aa935b7e6b10dfdb2ee936385094eb1fcf4af6ccff95f1327c6657d02bcef2b",
+    "notes":  "Clips auf einer Seite mit mehreren Hotkeys, echter Bildrate und Soundboard-Spur; keine kurzen Clips nach Neustarts; Stream-Deck-Aktion Clip mit eigener Länge; Pop-ups OLED-schwarz; Kacheln in Kategorien ziehen; Showtime entfernt; Dokumente rutscht nicht mehr.",
     "date":  "2026-12-10"
 }
