@@ -1,8 +1,8 @@
 {
-    "version":  "2.72.0",
+    "version":  "2.73.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.72.0.zip",
-    "sha256":  "0aa935b7e6b10dfdb2ee936385094eb1fcf4af6ccff95f1327c6657d02bcef2b",
-    "notes":  "Clips auf einer Seite mit mehreren Hotkeys, echter Bildrate und Soundboard-Spur; keine kurzen Clips nach Neustarts; Stream-Deck-Aktion Clip mit eigener Länge; Pop-ups OLED-schwarz; Kacheln in Kategorien ziehen; Showtime entfernt; Dokumente rutscht nicht mehr.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.73.0.zip",
+    "sha256":  "95ca1ac95f43463f9c634c3e6f80407b3dfca5814a6e38e678e967d52193a5df",
+    "notes":  "Widgets verschmelzen wie Wassertropfen, Live-Hintergrund im Widget-Glas, OLED-Schwarz ohne Glanz, schmale Symbolleiste mit System-Ringen und Suche, Update-Fenster lesbar.",
     "date":  "2026-12-10"
 }
