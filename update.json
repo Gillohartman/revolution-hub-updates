@@ -1,8 +1,8 @@
 {
-    "version":  "2.70.0",
+    "version":  "2.71.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.70.0.zip",
-    "sha256":  "a3a67f4e4742834c05a390e75657a030baa58471e0bb0a10cdb277da51c98aba",
-    "notes":  "Ruhiger und klarer: flache Knöpfe, nichts blinkt, Widgets bleiben stehen. Eigenes Face ID mit geführter Einrichtung. Crosshair auf einer Seite, Live-Vorschau fürs Tastatur-Licht, Seitenleiste mit langem Drücken verschieben, 10/70/alle Live-Hintergründe. Updates jetzt auch für Mac und Linux vorbereitet.",
-    "date":  "2026-12-09"
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.71.0.zip",
+    "sha256":  "b67acc5a3fac9902055cb723c74ae3dfb0da6326d50528004ce532b0ccb81d79",
+    "notes":  "Globale Suche (Strg+Umschalt+Alt), Akzentfarben, Seitenleiste mit Dashboards, Island: Öffnen bringt dich genau hin, Island standardmäßig OLED-Schwarz, alte Island-Widgets entfernt.",
+    "date":  "2026-12-10"
 }
