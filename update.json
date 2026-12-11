@@ -1,8 +1,8 @@
 {
-    "version":  "2.74.0",
+    "version":  "2.75.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.74.0.zip",
-    "sha256":  "ee442acfea004392e8766e1133cc7583cc9f93643c96b51c1151e5c4a423d26e",
-    "notes":  "Neue Leiste: Liquid Glass, grosse Widgets, Lautstärke per Mausrad, Widgets hinein- und herausziehen. Widgets aus einem Glas, schnelle schwarze Suche, Wortjagd, Rechtliches.",
-    "date":  "2026-12-10"
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.75.0.zip",
+    "sha256":  "604cb4ec14b2917e4dbb1e8d67e0ad782b23e160c9a766a26bf152b68a2bce09",
+    "notes":  "2.75: Widgets docken ueberall buendig an, Taskleiste ohne Streifen bei Vollbild und mit richtigem App-Klick, Startmenue wieder im Island-Glas ohne Flackern, Clips nimmt bei Spielen den Bildschirm auf, Live-Wallpaper ohne Raender, Wallpaper-Kontingent Pro 50, eigene Face-ID-App.",
+    "date":  "2026-12-11"
 }
