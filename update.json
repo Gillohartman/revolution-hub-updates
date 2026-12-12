@@ -1,8 +1,8 @@
 {
-    "version":  "2.75.0",
+    "version":  "2.75.1",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.75.0.zip",
-    "sha256":  "604cb4ec14b2917e4dbb1e8d67e0ad782b23e160c9a766a26bf152b68a2bce09",
-    "notes":  "2.75: Widgets docken ueberall buendig an, Taskleiste ohne Streifen bei Vollbild und mit richtigem App-Klick, Startmenue wieder im Island-Glas ohne Flackern, Clips nimmt bei Spielen den Bildschirm auf, Live-Wallpaper ohne Raender, Wallpaper-Kontingent Pro 50, eigene Face-ID-App.",
-    "date":  "2026-12-11"
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.75.1.zip",
+    "sha256":  "49659f9c95feefab5b4948518d6959643912e94a66dac9a384321ee047c5be92",
+    "notes":  "2.75.1: Kein Blinken mehr (Taskleiste setzte alle 3 s Auto-Hide neu; Seitenwechsel ohne Aufblitzen), Live-Hintergrund ohne Rand und Pause hält, Home verrutscht nicht mehr, Reiter-Balken behoben, Widgets docken überall an und liegen nie mehr ineinander, Startmenü ohne Blinken/schwarzen Hintergrund und nicht mehr abgeschnitten, Klick in der Taskleiste holt Apps nach vorne, Clips nimmt Spiele automatisch auf, Mikro synchron, FPS-Ziel passend zum Monitor.",
+    "date":  "2026-12-12"
 }
