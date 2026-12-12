@@ -1,8 +1,8 @@
 {
-    "version":  "2.75.2",
+    "version":  "2.75.3",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.75.2.zip",
-    "sha256":  "6a46ba4d8d3d1a4a2820f3b9392556a1159fa241b5d48fa1ed9e4531128bfdfe",
-    "notes":  "2.75.2: Island klappt mit einem weichen Nachfedern auf (kein doppeltes Blinken mehr), Lautstärkebalken folgt dem Tastatur-Rad sofort, Island durchsichtiger (75 %).",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.75.3.zip",
+    "sha256":  "ad801ba410aebc7f2fe088e0ea1fd59a3ed5630a472be5bd79364dab5ec0e434",
+    "notes":  "2.75.3: Island klappt mit einem weichen Nachfedern auf (kein doppeltes Blinken mehr), Lautstärkebalken folgt dem Tastatur-Rad sofort, Island durchsichtiger (75 %). Ersetzt 2.75.2 (Paketdatei korrigiert).",
     "date":  "2026-12-12"
 }
