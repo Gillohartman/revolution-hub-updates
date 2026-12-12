@@ -1,8 +1,8 @@
 {
-    "version":  "2.75.4",
+    "version":  "2.75.5",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.75.4.zip",
-    "sha256":  "b9f52668f8b22d23485344a2f5228bcd8b0570db3904801e33cc7ea3afe50d60",
-    "notes":  "2.75.4: Live-Transfer findet den anderen wieder zuverlässig (Verbindung erneuert sich nach Abbrüchen, Beitritt in unter 1 s), Live-Hintergrund ohne Bild-in-Bild-Rand (unsichtbarer Fensterrahmen entfernt), Taskleiste zeigt den Live-Hintergrund mit voller Bildrate.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.75.5.zip",
+    "sha256":  "66672a4d4f2eff7d19483f42243c8b5a86bfffc737115cc3d3dcae609eaaa83d",
+    "notes":  "2.75.5: Live-Transfer meldet nicht mehr faelschlich, dass schon ein anderer PC verbunden ist - abgebrochene Versuche werden verworfen, ein neuer Versuch klappt sofort.",
     "date":  "2026-12-12"
 }
