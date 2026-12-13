@@ -1,8 +1,8 @@
 {
-    "version":  "2.76.0",
+    "version":  "2.76.1",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.76.0.zip",
-    "sha256":  "d8cab63432850c756034f654e828074325788d12fa74574fdbe2b904233c3512",
-    "notes":  "2.76.0: Neue App Mic (Voice Changer, Soundboard, repariertes Revolution Mic), Sprachassistent Hey Revolution (DE/EN, offline), sauberere Karten und Reiter ohne Glanz, scharfe Desktop-Widgets, fluessigere Island, Live-Hintergrund ohne Rand und Blinken.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.76.1.zip",
+    "sha256":  "1dffb643eb695ba4bcfec02b4a994b8c212720212ead8284db4e59e8d4ff9f3f",
+    "notes":  "2.76.1: Alte Clips (vor dem 12.12.) bekommen einmalig +500 ms Mikro-Sync, weil ihr Mikro zu frueh lag. Der Mikro-Sync-Regler speichert jetzt bis +-1000 ms.",
     "date":  "2026-12-13"
 }
