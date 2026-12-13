@@ -1,8 +1,8 @@
 {
-    "version":  "2.75.5",
+    "version":  "2.76.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.75.5.zip",
-    "sha256":  "66672a4d4f2eff7d19483f42243c8b5a86bfffc737115cc3d3dcae609eaaa83d",
-    "notes":  "2.75.5: Live-Transfer meldet nicht mehr faelschlich, dass schon ein anderer PC verbunden ist - abgebrochene Versuche werden verworfen, ein neuer Versuch klappt sofort.",
-    "date":  "2026-12-12"
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.76.0.zip",
+    "sha256":  "d8cab63432850c756034f654e828074325788d12fa74574fdbe2b904233c3512",
+    "notes":  "2.76.0: Neue App Mic (Voice Changer, Soundboard, repariertes Revolution Mic), Sprachassistent Hey Revolution (DE/EN, offline), sauberere Karten und Reiter ohne Glanz, scharfe Desktop-Widgets, fluessigere Island, Live-Hintergrund ohne Rand und Blinken.",
+    "date":  "2026-12-13"
 }
