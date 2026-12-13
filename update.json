@@ -1,8 +1,8 @@
 {
-    "version":  "2.76.1",
+    "version":  "2.77.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.76.1.zip",
-    "sha256":  "1dffb643eb695ba4bcfec02b4a994b8c212720212ead8284db4e59e8d4ff9f3f",
-    "notes":  "2.76.1: Alte Clips (vor dem 12.12.) bekommen einmalig +500 ms Mikro-Sync, weil ihr Mikro zu frueh lag. Der Mikro-Sync-Regler speichert jetzt bis +-1000 ms.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.77.0.zip",
+    "sha256":  "ed498f2504d63d9879040e5dc0d17a7bf94e4b806ad0374f404f6dfbf70e0a20",
+    "notes":  "2.77.0: Mic-App mit Kopfhoerer-Schutz (Stereo erzwingen bei Bluetooth-Kopfhoerern) und Soundboard-Community (Boards mit Bildern teilen, uebernehmen, direkt aufs Stream Deck). Kopfhoerer-Mikro wird nicht mehr als echtes Mikrofon gemerkt.",
     "date":  "2026-12-13"
 }
