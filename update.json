@@ -1,8 +1,8 @@
 {
-    "version":  "2.79.0",
+    "version":  "2.80.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.79.0.zip",
-    "sha256":  "82fe9b174a516f7da1724ee939491cd84a163e952d6868635281633ddf3cadd1",
-    "notes":  "2.79.0: Minecraft-Server fuer Freunde im Internet ohne Port: automatische Router-Freigabe (UPnP) oder Tunnel ueber playit.gg mit einer Adresse ohne Port.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.80.0.zip",
+    "sha256":  "28cf1884428c0538a969a66aeb892bbf0f9817d0fbdbdfe09099a5268d43a639",
+    "notes":  "2.80.0: Minecraft-Server neu aufgeteilt (7 Bereiche), Mit Hub-Freunden spielen per Code ohne Port, playit repariert, Welten verwalten (Seed, Typ, wechseln, sichern, importieren) und live aendern.",
     "date":  "2026-12-14"
 }
