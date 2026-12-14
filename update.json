@@ -1,8 +1,8 @@
 {
-    "version":  "2.78.0",
+    "version":  "2.79.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.78.0.zip",
-    "sha256":  "e2968cc6bb657f5739bdfb18da872b1f69f2ce9f479d429de92579ab24284b32",
-    "notes":  "2.78.0: Minecraft-App mit neuem Reiter Server: eigener Paper-Server auf dem PC starten, RAM und Spielerzahl einstellen, IP anzeigen, Whitelist, Ops, Konsole und Plugins direkt aus Modrinth.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.79.0.zip",
+    "sha256":  "82fe9b174a516f7da1724ee939491cd84a163e952d6868635281633ddf3cadd1",
+    "notes":  "2.79.0: Minecraft-Server fuer Freunde im Internet ohne Port: automatische Router-Freigabe (UPnP) oder Tunnel ueber playit.gg mit einer Adresse ohne Port.",
     "date":  "2026-12-14"
 }
