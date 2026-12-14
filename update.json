@@ -1,8 +1,8 @@
 {
-    "version":  "2.80.0",
+    "version":  "2.81.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.80.0.zip",
-    "sha256":  "28cf1884428c0538a969a66aeb892bbf0f9817d0fbdbdfe09099a5268d43a639",
-    "notes":  "2.80.0: Minecraft-Server neu aufgeteilt (7 Bereiche), Mit Hub-Freunden spielen per Code ohne Port, playit repariert, Welten verwalten (Seed, Typ, wechseln, sichern, importieren) und live aendern.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.81.0.zip",
+    "sha256":  "8d9b67a8b2c1041aafb5348fb3cf14e232d8fcae3a5d6b33f693e3bbdb9102c2",
+    "notes":  "2.81.0: Server von Freunden - Minecraft-Server deiner Revolution-Freunde erscheinen ohne Code im Hub und automatisch in der Minecraft-Serverliste. Code bleibt als Rueckfall.",
     "date":  "2026-12-14"
 }
