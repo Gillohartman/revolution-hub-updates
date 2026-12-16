@@ -1,8 +1,8 @@
 {
-    "version":  "2.81.0",
+    "version":  "2.82.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.81.0.zip",
-    "sha256":  "8d9b67a8b2c1041aafb5348fb3cf14e232d8fcae3a5d6b33f693e3bbdb9102c2",
-    "notes":  "2.81.0: Server von Freunden - Minecraft-Server deiner Revolution-Freunde erscheinen ohne Code im Hub und automatisch in der Minecraft-Serverliste. Code bleibt als Rueckfall.",
-    "date":  "2026-12-14"
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.82.0.zip",
+    "sha256":  "4dee1afcfb3c99ed7564a6c63c56b29c6deb216b2cf8d85b99a8e57920a82a63",
+    "notes":  "Minecraft: Server per Code beitreten (neuer Reiter Beitreten), Server stehen automatisch in der Serverliste. Revolution Client und Legit Client 1.2.84 mit gleichem neuen Menue, neuen Logos, ohne Finder- und Todes-Sounds, alles standardmaessig aus. Clipper nimmt automatisch den Monitor mit dem Vollbild auf. Schnellerer Wechsel zwischen Mods, Schematics und Server.",
+    "date":  "2026-12-16"
 }
