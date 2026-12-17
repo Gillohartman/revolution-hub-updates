@@ -1,8 +1,8 @@
 {
-    "version":  "2.85.0",
+    "version":  "2.86.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.85.0.zip",
-    "sha256":  "3d907ec88f1a4b87de23ab98656ba3773c8821252477a3a1a0f8142fc330b846",
-    "notes":  "Link-Knopf neben dem Support: Link zur aktuellen Stelle kopieren, beim Anklicken oeffnet sich der Hub genau dort. Globale Suche neu gestaltet, Sprachmodul laesst sich wieder laden, Auswahlbalken ueber dem Menue behoben.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.86.0.zip",
+    "sha256":  "1ba37de9c7796b424eb27486117144ab16168c852708cf6bddd721549daa63dd",
+    "notes":  "Passwoerter ohne Master-Passwort, Pop-up bietet Einfuegen nur auf gespeicherten Seiten an",
     "date":  "2026-12-17"
 }
