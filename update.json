@@ -1,8 +1,8 @@
 {
-    "version":  "2.83.0",
+    "version":  "2.84.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.83.0.zip",
-    "sha256":  "34378f71908234a0cbbbe303e65d425730ebe5895d217aa25bd3f356db680172",
-    "notes":  "Telefon im Revolution Client, Karte und Wegpunkte, unbegrenzte Live-Hintergruende mit weichem Wechsel, Sprachassistent fuer den ganzen PC, Suche sofort tippbar",
-    "date":  "2026-12-16"
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.84.0.zip",
+    "sha256":  "c7c7dfbeedcf2187d63a2ed8c1af0c2a185917b1a1be5a70fca594fbc93143e6",
+    "notes":  "Neues Soundboard mit Deck zum Anordnen und 80 Meme-Sounds, ganze Decks teilen, Passwoerter im Browser speichern und einfuegen, Face ID einstellbar, Profil speichert schneller. Revolution Client 1.2.86: schneller Homescreen, Emote-Rad auf B, Skins und Cosmetics sofort fuer andere sichtbar, Chunks bleiben geladen, Schematics in der Welt ansehen, Anzeigen weichen sich aus.",
+    "date":  "2026-12-17"
 }
