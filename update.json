@@ -1,8 +1,8 @@
 {
-    "version":  "2.84.0",
+    "version":  "2.85.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.84.0.zip",
-    "sha256":  "c7c7dfbeedcf2187d63a2ed8c1af0c2a185917b1a1be5a70fca594fbc93143e6",
-    "notes":  "Neues Soundboard mit Deck zum Anordnen und 80 Meme-Sounds, ganze Decks teilen, Passwoerter im Browser speichern und einfuegen, Face ID einstellbar, Profil speichert schneller. Revolution Client 1.2.86: schneller Homescreen, Emote-Rad auf B, Skins und Cosmetics sofort fuer andere sichtbar, Chunks bleiben geladen, Schematics in der Welt ansehen, Anzeigen weichen sich aus.",
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.85.0.zip",
+    "sha256":  "3d907ec88f1a4b87de23ab98656ba3773c8821252477a3a1a0f8142fc330b846",
+    "notes":  "Link-Knopf neben dem Support: Link zur aktuellen Stelle kopieren, beim Anklicken oeffnet sich der Hub genau dort. Globale Suche neu gestaltet, Sprachmodul laesst sich wieder laden, Auswahlbalken ueber dem Menue behoben.",
     "date":  "2026-12-17"
 }
