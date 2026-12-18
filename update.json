@@ -1,8 +1,8 @@
 {
-    "version":  "2.86.0",
+    "version":  "2.87.0",
     "displayVersion":  "1.0.0 Beta",
-    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.86.0.zip",
-    "sha256":  "1ba37de9c7796b424eb27486117144ab16168c852708cf6bddd721549daa63dd",
-    "notes":  "Passwoerter ohne Master-Passwort, Pop-up bietet Einfuegen nur auf gespeicherten Seiten an",
-    "date":  "2026-12-17"
+    "url":  "https://raw.githubusercontent.com/Gillohartman/revolution-hub-updates/main/Revulution-Hub-Update-2.87.0.zip",
+    "sha256":  "810a1e31ce298e9da9e59e925f78e10360bdb5770894d7ff15a15a0b9c53c268",
+    "notes":  "Schematics in echten Minecraft-Texturen, Live-Hintergruende offline mit Pro und Max, Bluetooth-Koppeln abbrechbar und zu zweit, Passwoerter sicherer, Webseite auf Englisch",
+    "date":  "2026-12-18"
 }
